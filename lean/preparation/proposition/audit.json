@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "shape",
+      "conclusion": "The ordered positive row lengths define an arbitrary finite Young diagram.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "selection",
+      "conclusion": "A sublist selects any subset of the row positions and preserves their nonincreasing order.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "dominance",
+      "conclusion": "Each leading row sum is at least the conjugate leading column sum at every prefix length.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "tableau",
+      "conclusion": "A single two-index function fills every occupied cell of the diagram.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "rows",
+      "conclusion": "The finite image equals the allowed symbols for that row, so all symbols appear exactly once.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "columns",
+      "conclusion": "Any two occupied cells in the same column have different entries.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Prefix length zero gives an automatic equality. Lengths beyond the number of parts and columns are handled by take and natural truncation.",
+      "clause": "sufficiency",
+      "conclusion": "The proposition asks for the existence of the Latin filling from the all-subpartition width assumption.",
+      "definitions": "A sorted list gives the diagram, and the conjugate prefix is the sum of the row contributions truncated at the prefix length.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The finite image represents the set of symbols appearing in each row.",
+      "hypotheses": "Positive part sizes and weak decrease define the partition. Every row sublist retains all multiplicities arising from its chosen positions.",
+      "nonvacuity": "The one-cell partition is wide and admits the unique one-cell filling. This imposes no artificial conditions outside occupied cells.",
+      "quantifiers": "Every finite partition is quantified and the width condition requires every choice of rows and every positive prefix length.",
+      "scope_and_credit": "Chow and Taylor are credited for the conjecture. The cited theorem for three distinct row lengths leaves the full sufficiency direction open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "94cf1d19378b9f9fcd59c7a34852803138b6f922604005df1bcca1ac3560a771",
+  "repository": "lean4human/L4H-20261215-181413-C52F-LatinTableauxForAllWidePartitions",
+  "reviewer_operation": "site-review-jylPXZ-fssyrEtz1KQMordtSG_VAYV19GZJRUsBaflc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Garden conjecture and final discussion explicitly separate the two directions. The requested direction starts with a decreasing list of positive row lengths. Sublist selection represents every submultiset, including repeated rows. For each prefix length, summing the minimum of that length and each row length counts boxes in the corresponding leading columns. This is the conjugate prefix sum. The zero-based tableau symbols correspond to the positive source symbols by adding one. Surjectivity onto a finite row-sized set from a domain of that same size implies the required permutation. The explicit column inequalities impose distinctness for occupied cells only. https://web.archive.org/web/20261213055054id_/https://www.openproblemgarden.org/op/wide_partition_conjecture",
+  "source_digest": "24941b641acc3b6886c748a6f163d23b90e86ed6927b9131d64ccc188101de86",
+  "target_id": "proposition"
+}
