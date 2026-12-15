@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-181413-C52F-LatinTableauxForAllWidePartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d90dfef28c4be919eb1766c6346ca0ec50d47938b9f747f065f80d5626b35da2",
+      "source": {
+        "revision": "cfa2c3107b0e81bf8b1f3e2d2f79311b7896014d",
+        "path": "README.md",
+        "sha256": "24941b641acc3b6886c748a6f163d23b90e86ed6927b9131d64ccc188101de86",
+        "authors": [
+          "Timothy Y. Chow",
+          "Brian D. Taylor"
+        ],
+        "locator": "Open Problem Garden, node 2063, Conjecture and Discussion, wide implies Latin",
+        "prior_credit": "Timothy Y. Chow and Brian D. Taylor proposed the conjecture. Chow, Fan, Goemans and Vondrák state this free matroid case as Conjecture 1 and credit Victor Reiner with the necessary condition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\lambda$ be an integer partition. Call it wide if every partition $\\mu$ obtained by deleting any selection of rows satisfies $\\sum_{i=1}^{k}\\mu_i\\ge\\sum_{j=1}^{k}\\mu'_j$ for every positive integer $k$, where $\\mu'$ is the conjugate partition. Does every wide partition admit a filling of its Young diagram in which row $i$ is a permutation of $1,\\ldots,\\lambda_i$ and no column has a repeated entry?",
+          "title": "Do all wide partitions admit Latin tableaux?",
+          "value": "Deleting rows preserves a Latin filling. Counting the smallest symbols in the remaining cells gives the dominance inequalities. The question is whether those inequalities already ensure a single compatible filling."
+        },
+        "zh": {
+          "statement": "设 $\\lambda$ 为整数分拆。若任意删去若干行所得的每个分拆 $\\mu$ 对所有正整数 $k$ 均满足 $\\sum_{i=1}^{k}\\mu_i\\ge\\sum_{j=1}^{k}\\mu'_j$，则称 $\\lambda$ 为宽分拆，其中 $\\mu'$ 为 $\\mu$ 的共轭分拆。每个宽分拆的杨图是否都能填入整数，使第 $i$ 行是 $1,\\ldots,\\lambda_i$ 的一个排列，且每一列内的数互不相同？",
+          "title": "每个宽分拆都能作拉丁填充吗？",
+          "value": "删行保留拉丁填充的性质。计算剩余各行中最小的若干种数占了多少格，可得支配不等式。问题在于这些不等式是否足以保证存在一个同时满足所有行列要求的填充。"
+        }
+      }
+    }
+  }
 }
