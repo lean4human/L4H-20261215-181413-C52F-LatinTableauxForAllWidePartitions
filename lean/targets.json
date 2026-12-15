@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d90dfef28c4be919eb1766c6346ca0ec50d47938b9f747f065f80d5626b35da2",
-      "source": {
-        "revision": "cfa2c3107b0e81bf8b1f3e2d2f79311b7896014d",
-        "path": "README.md",
-        "sha256": "24941b641acc3b6886c748a6f163d23b90e86ed6927b9131d64ccc188101de86",
-        "authors": [
-          "Timothy Y. Chow",
-          "Brian D. Taylor"
-        ],
-        "locator": "Open Problem Garden, node 2063, Conjecture and Discussion, wide implies Latin",
-        "prior_credit": "Timothy Y. Chow and Brian D. Taylor proposed the conjecture. Chow, Fan, Goemans and Vondrák state this free matroid case as Conjecture 1 and credit Victor Reiner with the necessary condition."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\lambda$ be an integer partition. Call it wide if every partition $\\mu$ obtained by deleting any selection of rows satisfies $\\sum_{i=1}^{k}\\mu_i\\ge\\sum_{j=1}^{k}\\mu'_j$ for every positive integer $k$, where $\\mu'$ is the conjugate partition. Does every wide partition admit a filling of its Young diagram in which row $i$ is a permutation of $1,\\ldots,\\lambda_i$ and no column has a repeated entry?",
@@ -36,7 +23,44 @@
           "title": "每个宽分拆都能作拉丁填充吗？",
           "value": "删行保留拉丁填充的性质。计算剩余各行中最小的若干种数占了多少格，可得支配不等式。问题在于这些不等式是否足以保证存在一个同时满足所有行列要求的填充。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty shape and empty sublist satisfy the conditions. At k equal to zero both sums vanish. A prefix longer than the number of selected rows uses all the rows. Beyond the longest row every minimum is the full row length. The sublist relation preserves multiplicity even for ties.",
+        "correspondence": {
+          "conclusion": "There is one filling of the whole shape whose rows use exactly their prescribed labels and whose entries in any column are pairwise distinct.",
+          "correspondence": "An image equal to the full range of r labels from exactly r positions forces bijectivity. Adding one to every label gives the source convention. For unequal occupied rows in a column there is exactly one increasing order of their indices. Values outside the shape are never queried. Conversely subtracting one from a source filling and extending by zero supplies the required function.",
+          "definitions": "Every selected multiset of rows has a decreasing listing obtained as a sublist, and conversely. Each row of length r contributes min(r,k) cells in the first k columns. Their total is the sum of the first k conjugate parts. Taking k entries of the sorted sublist gives the first k original parts.",
+          "hypotheses": "Weak decrease and positivity are required for the original list. For every sublist and every prefix length, the sum on the column side is bounded above by the sum on the row side.",
+          "reviewer": "site-review-jylPXZ-fssyrEtz1KQMordtSG_VAYV19GZJRUsBaflc",
+          "scope": "All integer partitions in the free matroid version of Conjecture 1 in Chow et al. The other implication has a separate entry with the existing proof.",
+          "source_statement": "The Garden states an equivalence and explicitly separates off the known necessary condition. Its remaining question asks for a Latin filling of every wide shape."
+        },
+        "dependencies": "The target uses list order, sublists, prefix sums and images of finite ranges. It assumes no part of the conjecture or its converse.",
+        "domains": "A shape is a finite weakly decreasing list of positive natural numbers. Row and column indices and labels start at zero. The filling on other arguments can be arbitrary.",
+        "evidence": {
+          "audit_sha256": "4046b0c794d52251285cb52571f7268afef2bf8e54cd14bb21fcf4081772c6a1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "94cf1d19378b9f9fcd59c7a34852803138b6f922604005df1bcca1ac3560a771"
+        },
+        "nonvacuity": "The shape (2,2) satisfies the inequalities for both rows together and for each single row. The two rows (1,2) and (2,1) give a filling. The shape (1,1) fails the inequality at k equal to one.",
+        "preparer": "site-publication-cfa2c3107b0e81bf8b1f3e2d2f79311b7896014d",
+        "reviewer": "site-review-jylPXZ-fssyrEtz1KQMordtSG_VAYV19GZJRUsBaflc",
+        "source_sha256": "24941b641acc3b6886c748a6f163d23b90e86ed6927b9131d64ccc188101de86",
+        "target_digest": "d90dfef28c4be919eb1766c6346ca0ec50d47938b9f747f065f80d5626b35da2"
+      },
+      "source": {
+        "authors": [
+          "Timothy Y. Chow",
+          "Brian D. Taylor"
+        ],
+        "locator": "Open Problem Garden, node 2063, Conjecture and Discussion, wide implies Latin",
+        "path": "README.md",
+        "prior_credit": "Timothy Y. Chow and Brian D. Taylor proposed the conjecture. Chow, Fan, Goemans and Vondrák state this free matroid case as Conjecture 1 and credit Victor Reiner with the necessary condition.",
+        "revision": "cfa2c3107b0e81bf8b1f3e2d2f79311b7896014d",
+        "sha256": "24941b641acc3b6886c748a6f163d23b90e86ed6927b9131d64ccc188101de86"
+      },
+      "state": "ready",
+      "target_digest": "d90dfef28c4be919eb1766c6346ca0ec50d47938b9f747f065f80d5626b35da2"
     }
   }
 }
